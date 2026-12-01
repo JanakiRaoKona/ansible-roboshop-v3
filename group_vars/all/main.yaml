@@ -8,21 +8,29 @@
 
 # ansible_user: "{{ vault_ansible_user }}"
 # ansible_password: "{{ vault_ansible_password }}" 
-# mysql_root_password: "{{ vault_mysql_root_password }}"
-# rabbitmq_user: "{{ vault_rabbitmq_user }}"
-# rabbitmq_password: "{{ vault_rabbitmq_password }}"
-# shipping_db_user: "{{ vault_shipping_db_user }}"
-# shipping_db_password: "{{ vault_shipping_db_password }}"
+
+mysql_root_password: RoboShop@1
+rabbitmq_user: roboshop
+rabbitmq_password: roboshop123
+shipping_db_user: shipping
+shipping_db_password: RoboShop@1
 
 mongodb_host: mongodb-{{ env }}.janakiraodevops.online
 redis_host: redis-{{ env }}.janakiraodevops.online  
 mysql_host: mysql-{{ env }}.janakiraodevops.online 
 rabbitmq_host: rabbitmq-{{ env }}.janakiraodevops.online 
 
-catalogue_host: catalogue-{{ env }}.janakiraodevops.online 
-user_host: user-{{ env }}.janakiraodevops.online 
-cart_host: cart-{{ env }}.janakiraodevops.online 
-shipping_host: shipping-{{ env }}.janakiraodevops.online
-payment_host: payment-{{ env }}.janakiraodevops.online
+domain: janakiraodevops.online
+catalogue_host: catalogue-backend-alb-{{ env }}.janakiraodevops.online 
+user_host: user-backend-alb-{{ env }}.janakiraodevops.online 
+cart_host: cart-backend-alb-{{ env }}.janakiraodevops.online 
+shipping_host: shipping-backend-alb-{{ env }}.janakiraodevops.online
+payment_host: payment-backend-alb-{{ env }}.janakiraodevops.online
+
+# catalogue_host: catalogue-{{ env }}.janakiraodevops.online 
+# user_host: user-{{ env }}.janakiraodevops.online 
+# cart_host: cart-{{ env }}.janakiraodevops.online 
+# shipping_host: shipping-{{ env }}.janakiraodevops.online
+# payment_host: payment-{{ env }}.janakiraodevops.online
 
 frontend_host: frontend-{{ env }}.janakiraodevops.online
