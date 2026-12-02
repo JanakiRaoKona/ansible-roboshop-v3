@@ -21,11 +21,12 @@ mysql_host: mysql-{{ env }}.janakiraodevops.online
 rabbitmq_host: rabbitmq-{{ env }}.janakiraodevops.online 
 
 domain: janakiraodevops.online
-catalogue_host: catalogue-backend-alb-{{ env }}.janakiraodevops.online 
-user_host: user-backend-alb-{{ env }}.janakiraodevops.online 
-cart_host: cart-backend-alb-{{ env }}.janakiraodevops.online 
-shipping_host: shipping-backend-alb-{{ env }}.janakiraodevops.online
-payment_host: payment-backend-alb-{{ env }}.janakiraodevops.online
+
+catalogue_host: catalogue.backend-alb-{{ env }}.janakiraodevops.online 
+user_host: user.backend-alb-{{ env }}.janakiraodevops.online 
+cart_host: cart.backend-alb-{{ env }}.janakiraodevops.online 
+shipping_host: shipping.backend-alb-{{ env }}.janakiraodevops.online
+payment_host: payment.backend-alb-{{ env }}.janakiraodevops.online
 
 # catalogue_host: catalogue-{{ env }}.janakiraodevops.online 
 # user_host: user-{{ env }}.janakiraodevops.online 
