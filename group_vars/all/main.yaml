@@ -34,4 +34,4 @@ payment_host: payment.backend-alb-{{ env }}.janakiraodevops.online
 # shipping_host: shipping-{{ env }}.janakiraodevops.online
 # payment_host: payment-{{ env }}.janakiraodevops.online
 
-frontend_host: frontend-{{ env }}.janakiraodevops.online
+# frontend_host: frontend-{{ env }}.janakiraodevops.online
